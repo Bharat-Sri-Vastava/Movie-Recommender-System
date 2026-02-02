@@ -1,0 +1,9 @@
+# Large pickle files (generated during processing)
+*.pkl
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.exe
+.DS_Store
+venv/
+env/
